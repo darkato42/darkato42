@@ -21,5 +21,4 @@ By day I'm a senior software developer in financial services, working with .NET 
 ### ✨ A bit more
 
 - 👯 I'm looking to collaborate on productivity boosting tools
-- ⚡ Fun fact: my birthday is a prime number
 - 📫 How to reach me: [wu-yulin.com](https://wu-yulin.com)
