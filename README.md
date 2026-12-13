@@ -21,4 +21,4 @@ By day I'm a senior software developer in financial services, working with .NET 
 ### ✨ A bit more
 
 - 👯 I'm looking to collaborate on productivity boosting tools
-- 📫 How to reach me: [wu-yulin.com](https://wu-yulin.com)
+- 📫 How to reach me: [me+github@wu-yulin.com](mailto:me+github@wu-yulin.com) or [wu-yulin.com](https://wu-yulin.com)
